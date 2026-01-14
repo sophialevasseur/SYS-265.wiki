@@ -288,3 +288,11 @@
 * Go to **Network and Sharing Center** ---> **Ethernet0** --- > **Properties** --- > Select **Internet Protocol Version (TCP/IPv4)** and click **Properties**
 * Preferred DNS Server: **10.0.5.5**
 * Click **Ok** to save work
+
+# Terms from class that caused me some confusion
+
+* Distributed Systems
+> "Security in a distributed system poses unique challenges that need to be considered when designing and implementing systems. A compromised computer or network may not be the only location where data is at risk; other systems or segments may also become infected with malicious code"
+
+* Segmentation of Services
+> Segmentation divides a computer network into smaller parts.
