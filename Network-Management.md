@@ -57,11 +57,72 @@
 
 ***
 
- * In the drop-down bar, select Services -> SNMP
+* In the drop-down bar, select Services -> SNMP
+* Enter the following information: 
 
+***
 
+<img width="748" height="719" alt="image" src="https://github.com/user-attachments/assets/217a9e88-e81c-4c2c-964e-3901d3942aca" />
 
+***
 
+<img width="668" height="724" alt="image" src="https://github.com/user-attachments/assets/b458d82c-ee84-4470-8f7c-ee6c62d6ff5b" />
+
+***
+
+* Click Save, then restart SNMP services by going to the top of the SNMP page and clicking the red restart button
+
+***
+
+<img width="136" height="51" alt="image" src="https://github.com/user-attachments/assets/043166b0-6bd9-4848-8260-7f6467d32ff1" />
+
+***
+
+# Configure nmon01: 
+## Set up Network Config: 
+* type the command `nmtui` to pull up the network settings
+
+* IP Address:
+> 10.0.5.11
+* Subnet Mask: 
+> /24
+* Gateway: 
+> 10.0.5.2
+* DNS Server:
+> 10.0.5.5
+
+* Set your hostname before you exit out of nmtui
+
+## Create a new user and add to the root group
+* Adding a user
+> `useradd sophia`
+* Giving the new user a password
+> `passwd sophia`
+* Adding the new user to the privileged user group
+> `usermod -aG wheel sophia`
+
+## Add both web01-sophia and nmon-sophia to the PTR records: 
+* Open mgmt01-sophia VM, go to Server Manager, then open the Tools panel and navigate to DNS
+* Make sure that you add the Forward and reverse lookup zones under the ad01 server rather than the mgmt01 server
+
+## SSH from mgmt01 to nmon01
+* In the mgmt01 server, open either PowerShell or CMD and ssh to nmon01
+
+> `ssh sophia@nmon01-sophia`
+
+# Install and Test SNMP Client on nmon01
+* sudo yum install net-snmp-utils
+* sudo dnf install bind-utils
+
+## Deliverable 1: 
+> `nslookup 10.0.5.2`
+> `snmpwalk -Os -c SYS265 -v2c fw01-sophia system`
+
+***
+
+<img width="443" height="204" alt="image" src="https://github.com/user-attachments/assets/dfaea012-2fba-4ab7-b9ca-cbbe30c7affb" />
+
+***
 
 
 
