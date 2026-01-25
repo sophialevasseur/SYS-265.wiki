@@ -124,6 +124,53 @@
 
 ***
 
+# Install SNMPD (a SNMP Server) on web01
+* Run the following command: 
+> `sudo yum install net-snmp-utils net-snmp`
+
+* Make a backup copy of /etc/snmp/snmpd.conf and create a new/blank version: 
+> cp snmpd.conf snmpd2.conf
+
+***
+
+<img width="754" height="167" alt="image" src="https://github.com/user-attachments/assets/85814c61-3332-4cd0-aea2-533bcd515cb4" />
+
+***
+
+* to remove file contents
+> sudo rm snmpd.conf
+
+
+***
+
+<img width="589" height="243" alt="image" src="https://github.com/user-attachments/assets/44d60ae5-674f-473a-bed5-82a4c235908e" />
+
+***
+
+> sudo systemctl enable snmp
+> sudo systemctl start snmp
+> udo systemctl status snmpd
+
+> sudo systemctl list-unit-files | grep snmp
+
+
+## Reload your firewall and add ports 161/162
+
+***
+
+<img width="978" height="225" alt="image" src="https://github.com/user-attachments/assets/6e149ea9-d655-456b-9dd3-1ac1f65d4d55" />
+
+***
+
+
+
+
+
+
+
+
+
+
 
 
 
