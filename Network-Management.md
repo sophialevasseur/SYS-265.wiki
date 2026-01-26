@@ -178,6 +178,29 @@
 
 ***
 
+## Install SNMP Service on AD01
+* Go to server manager on mgmt01 and click All Servers
+* Right-click your AD01 and select Add roles and Features
+* Skip to features and select SNMP Service then install
+
+***
+
+<img width="748" height="544" alt="image" src="https://github.com/user-attachments/assets/a3b7a695-e90d-4939-96bb-874931d0f69a" />
+
+***
+
+* Follow those same steps on the mgmt server but instead click Remote Server Administration tools and select SNMP tools.
+
+***
+
+<img width="734" height="523" alt="image" src="https://github.com/user-attachments/assets/7824b789-3511-4ab7-9043-28f9411336d9" />
+
+***
+
+
+
+
+
 
 
 
