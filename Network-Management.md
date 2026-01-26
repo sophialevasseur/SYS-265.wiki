@@ -129,7 +129,7 @@
 > `sudo yum install net-snmp-utils net-snmp`
 
 * Make a backup copy of /etc/snmp/snmpd.conf and create a new/blank version: 
-> cp snmpd.conf snmpd2.conf
+> `cp snmpd.conf snmpd2.conf`
 
 ***
 
@@ -138,7 +138,7 @@
 ***
 
 * to remove file contents
-> sudo rm snmpd.conf
+> `sudo rm snmpd.conf`
 
 
 ***
@@ -147,11 +147,13 @@
 
 ***
 
-> sudo systemctl enable snmp
-> sudo systemctl start snmp
-> udo systemctl status snmpd
+> `sudo systemctl enable snmp`
 
-> sudo systemctl list-unit-files | grep snmp
+> `sudo systemctl start snmp`
+
+> `sudo systemctl status snmpd`
+
+> `sudo systemctl list-unit-files | grep snmp`
 
 
 ## Reload your firewall and add ports 161/162
@@ -162,15 +164,19 @@
 
 ***
 
+* Make sure your server is listening on the right ports (mine was not oops)
+> sudo ss -tulnp | grep snnmpd
 
+## On your nmon01 run the following commands for the deliverable 
+> `nslookup 10.0.5.200`
 
+> `snmpwalk -Os -c SYS265 -v2c web01-sophia system`
 
+***
 
+<img width="894" height="573" alt="image" src="https://github.com/user-attachments/assets/26a3fe6f-fbbe-4639-8e82-0ea60d8363e2" />
 
-
-
-
-
+***
 
 
 
