@@ -197,6 +197,50 @@
 
 ***
 
+## Enable Remote Management on AD01
+* First we need to change the firewall permissions. Open PowerShell and run the following 2 commands: 
+> `Enter-PSSession -ComputerName ad01-sophia -Credential sophia\administrator`
+
+> `Set-NetFirewallRule -DisplayGroup "Remote Event Log Management" -Enabled True`
+
+***
+
+<img width="1207" height="275" alt="image" src="https://github.com/user-attachments/assets/87d0c365-57d4-488a-913a-37b4ccaccb63" />
+
+***
+
+* Now in Server Manager, go to all servers, right-click on ad01, and select Computer Management. If you successfully did the last two PowerShell commands right that should be successful
+
+# SNMP Service Security Properties on AD01
+* Click Service and Applications -> Services -> Scroll to and select SNMP Service
+* In the security tab add SYS265 to the community and add nmon01-sophia to the list of hosts
+* Click apply then ok
+
+***
+
+<img width="394" height="454" alt="image" src="https://github.com/user-attachments/assets/75a8abf2-0d87-4a54-a657-2c3a995cacce" />
+
+***
+
+* Click the restart service button 
+
+***
+
+<img width="249" height="80" alt="image" src="https://github.com/user-attachments/assets/d652a869-12ed-4843-9883-ca49f3cfdb48" />
+
+***
+
+* You should see the following result on nmon01
+
+***
+
+<img width="311" height="71" alt="image" src="https://github.com/user-attachments/assets/5a73ab7e-db1d-4c57-965a-2e8dfac3a737" />
+
+***
+
+* Repeat on mgmt server***
+
+
 
 
 
