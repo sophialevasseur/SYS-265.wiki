@@ -238,9 +238,23 @@
 
 ***
 
-* Repeat on mgmt server***
+## tcpdump
 
+* Install tcpdump on your web01 (if yum doesn't work, try dnf)
+> `sudo yum install tcpdump`
 
+* Run the following command: 
+> `sudo tcpdump -i ens18 port 161 -c 10`
+
+* While this is running, go to your nmon01 and type the following command: 
+> snmpwalk -Os -c SYS265 -v2c web01-sophia system
+
+* You should see this output on your WEB01:
+***
+
+<img width="566" height="153" alt="image" src="https://github.com/user-attachments/assets/3b647731-1293-47f9-b9f1-8e00b7fd5d57" />
+
+***
 
 
 
