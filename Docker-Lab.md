@@ -16,6 +16,9 @@
 * Give user root priveledge: 
 > `usermod -aG wheel sophia`
 
+* If the wheel group isn't present, enter this command then do the above command again
+> `sudo groupadd wheel`
+
 * Set hostname: 
 > `hostnamectl set-hostname docker01-sophia`
 
@@ -24,7 +27,8 @@
 
 ## 
 
-
+# Network Config
+* 
 
 
 
