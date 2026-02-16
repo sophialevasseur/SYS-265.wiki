@@ -33,6 +33,22 @@
 
 ***
 
+## Git Push trouble shooting: 
+* Git no longer uses password authentication in this manner so we have to create an ssh key on docker01
+
+***
+<img width="1692" height="665" alt="image" src="https://github.com/user-attachments/assets/d8cfb498-c55d-4ae2-86fd-5ec8dc8a9faa" />
+
+***
+<img width="1192" height="167" alt="image" src="https://github.com/user-attachments/assets/8c8c15ee-ab23-4328-9d21-7539efddba2f" />
+
+***
+<img width="1088" height="213" alt="image" src="https://github.com/user-attachments/assets/0b713baf-5cb9-45e3-bccf-e9045ce3aa85" />
+
+***
+<img width="1615" height="184" alt="image" src="https://github.com/user-attachments/assets/1972f1e0-13f8-46e1-96b0-c5512215da85" />
+
+***
 
 
 
