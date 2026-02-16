@@ -78,11 +78,37 @@
 
 <img width="563" height="371" alt="image" src="https://github.com/user-attachments/assets/e096c4a7-c628-4e95-af5d-eee876c48b54" />
 
+***
+<img width="1540" height="1098" alt="image" src="https://github.com/user-attachments/assets/9f781c6c-f0a5-4895-a5c4-b370487dec82" />
+
+***
+
+# Clone your repo on mgmt01
+* PAT: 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\
+
+***
+<img width="1298" height="641" alt="image" src="https://github.com/user-attachments/assets/7cffd3e5-f265-4e41-8be2-a5ed2efd1780" />
+
+***
 
 
+# Modify your repo
 
+* 
 
+***
+<img width="1993" height="457" alt="image" src="https://github.com/user-attachments/assets/cc01f550-a604-4f0a-b297-42d55a8e7a72" />
 
+***
+<img width="1120" height="1160" alt="image" src="https://github.com/user-attachments/assets/a1f00238-0b0e-4389-bee3-4de1fd41f0e3" />
+
+***
+Deliveable 4: 
+<img width="566" height="395" alt="image" src="https://github.com/user-attachments/assets/a0e4a5a4-b58f-4103-ba4e-7e263afcf1fd" />
+
+***
+
+<img width="1078" height="85" alt="image" src="https://github.com/user-attachments/assets/1e01f8c9-a331-4849-830f-86ba070c4ae6" />
 
 
 
