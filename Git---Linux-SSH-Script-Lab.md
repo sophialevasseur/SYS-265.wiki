@@ -56,6 +56,27 @@
 
 ***
 
+* Make sure you type your key in properly and completely. If that doesn't work, force the ssh with the following command
+
+
+***
+<img width="1616" height="97" alt="image" src="https://github.com/user-attachments/assets/7aea2dda-79b7-4ee1-a607-bbdc281cbd9f" />
+
+***
+
+
+# Deliverable 1: 
+<img width="874" height="513" alt="image" src="https://github.com/user-attachments/assets/7de374b1-196a-427c-a163-c23b8e5500d0" />
+
+# Git clone
+## Deliverable 2: 
+<img width="963" height="291" alt="image" src="https://github.com/user-attachments/assets/a7fb52fa-2218-4e8f-b74d-cb74923f4cb0" />
+
+# Git for windows
+* Download git on mgmt
+***
+
+<img width="563" height="371" alt="image" src="https://github.com/user-attachments/assets/e096c4a7-c628-4e95-af5d-eee876c48b54" />
 
 
 
