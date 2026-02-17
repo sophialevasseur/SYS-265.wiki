@@ -65,14 +65,14 @@
 ***
 
 
-# Deliverable 1: 
+## Deliverable 1: 
 <img width="874" height="513" alt="image" src="https://github.com/user-attachments/assets/7de374b1-196a-427c-a163-c23b8e5500d0" />
 
-# Git clone
+## Git clone
 ## Deliverable 2: 
 <img width="963" height="291" alt="image" src="https://github.com/user-attachments/assets/a7fb52fa-2218-4e8f-b74d-cb74923f4cb0" />
 
-# Git for windows
+## Git for windows
 * Download git on mgmt
 ***
 
@@ -83,7 +83,7 @@
 
 ***
 
-# Clone your repo on mgmt01
+## Clone your repo on mgmt01
 * PAT: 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\
 
 ***
@@ -92,7 +92,7 @@
 ***
 
 
-# Modify your repo
+## Modify your repo
 
 * 
 
@@ -103,7 +103,7 @@
 <img width="1120" height="1160" alt="image" src="https://github.com/user-attachments/assets/a1f00238-0b0e-4389-bee3-4de1fd41f0e3" />
 
 ***
-Deliveable 4: 
+## Deliveable 4: 
 <img width="566" height="395" alt="image" src="https://github.com/user-attachments/assets/a0e4a5a4-b58f-4103-ba4e-7e263afcf1fd" />
 
 ***
@@ -111,7 +111,7 @@ Deliveable 4:
 <img width="1078" height="85" alt="image" src="https://github.com/user-attachments/assets/1e01f8c9-a331-4849-830f-86ba070c4ae6" />
 
 
-# Git Pull
+## Git Pull
 <img width="887" height="513" alt="image" src="https://github.com/user-attachments/assets/2c13fbfc-d835-44da-a74a-2deac7459134" />
 
 # Part 2: Hardening SSH
