@@ -112,7 +112,29 @@ Deliveable 4:
 
 
 # Git Pull
-* 
+<img width="887" height="513" alt="image" src="https://github.com/user-attachments/assets/2c13fbfc-d835-44da-a74a-2deac7459134" />
+
+# Part 2: Hardening SSH
+* on web01
+* Install git
+> `sudo yum install git`
+
+> sudo git clone https://github.com/sophialevasseur/SYS-265
+
+* Add your email and username with git config
+
+***
+
+<img width="1126" height="266" alt="image" src="https://github.com/user-attachments/assets/f348d637-375a-4eca-86b1-895d3966f0f7" />
+
+***
+<img width="982" height="129" alt="image" src="https://github.com/user-attachments/assets/6cb2fbcf-8ba6-418f-95ca-c9fe446908ae" />
+***
+
+<img width="963" height="210" alt="image" src="https://github.com/user-attachments/assets/8e5ac0f5-43ee-477d-8099-5e07da00f60e" />
+
+***
+
 
 
 
