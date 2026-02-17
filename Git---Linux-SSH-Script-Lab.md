@@ -135,6 +135,18 @@ Deliveable 4:
 
 ***
 
+* troubleshooting: 
+* make sure your named user has ownership of the linux repo
+
+
+
+
+
+
+
+
+
+
 
 
 
