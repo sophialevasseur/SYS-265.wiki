@@ -53,6 +53,13 @@
 <img width="837" height="554" alt="image" src="https://github.com/user-attachments/assets/92454336-eb95-45ab-be5a-7632a5950e13" />
 
 ***
+### Ow.
+* Cute pic of my VM getting destroyed: 
+
+***
+<img width="1369" height="373" alt="image" src="https://github.com/user-attachments/assets/00425e8c-6398-4ec7-aa18-1b3396de237d" />
+
+***
 
 
 ## Note: 
@@ -60,10 +67,7 @@
 * The data in the Docker volumes is preserved and loaded when you restart the cluster with `docker-compose up`. 
 * To delete the data volumes when you bring down the cluster, specify the -v option: `docker-compose down -v`.
 
-# 
-
-
-References: 
+# References: 
 https://www.elastic.co/docs/deploy-manage/deploy/self-managed/install-elasticsearch-docker-compose
 https://www.elastic.co/guide/en/elasticsearch/reference/7.5/docker.html 
 
