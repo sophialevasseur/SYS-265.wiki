@@ -1,47 +1,59 @@
 # Installing Elasticsearch on Docker
 
-# Pulling the image
-* `docker pull docker.elastic.co/elasticsearch/elasticsearch:8.12.2`
+## Pulling the image
+* `docker pull docker.elastic.co/elasticsearch/elasticsearch-wolfi:9.3.0`
 
-# Creating a new docker network
-* `docker network create elastic || true`
+## Create a new directory in docker01
+* Navigate to github and create a new directory named project in docker named project
+* Create two files with the following code: 
+    * docker-compose.yml   ---> Code Link: https://github.com/elastic/elasticsearch/blob/main/docs/reference/setup/install/docker/docker-compose.yml
 
-# This runs an elasticsearch docker container with security enabled and configured on a single node
-docker run -d --name elasticsearch \
-  --network elastic \
-  -p 9200:9200 -p 9300:9300 \
-  -e "discovery.type=single-node" \
-  -e "ELASTIC_PASSWORD=ChangeMe123!" \
-  -e "xpack.security.enabled=true" \
-  -e "xpack.security.http.ssl.enabled=false" \
-  -e "ES_JAVA_OPTS=-Xms1g -Xmx1g" \
-  -v esdata:/usr/share/elasticsearch/data \
-  docker.elastic.co/elasticsearch/elasticsearch:8.12.2
+    * .env                 ---> Code Link: https://github.com/elastic/elasticsearch/blob/main/docs/reference/setup/install/docker/.env
 
-# This command verifies that Elasticsearch is installed and running.
-* `docker ps -a –filter “name=elasticsearch”`
-
-
+* In your .env file, create your Elasticsearch and Kibana passwords
 
 ***
-
-***
-
-***
+<img width="580" height="255" alt="image" src="https://github.com/user-attachments/assets/9d3f840e-98c5-4f5e-85da-9c8ee5181de3" />
 
 ***
 
 
-# Starting a single node cluster with Docker
-* `docker run -p 9200:9200 -p 9300:9300 -e "discovery.type=single-node" docker.elastic.co/elasticsearch/elasticsearch:7.5.2`
+* on your docker vm pull the new directory to your vm with the following command
+    * `git pull`
 
-# Starting a multinode cluster with Docker Compose
-* Create a docker-compose.yml file: 
-* Start Docker Compose to bring up the file:
-> `docker-compose up`
+* When you ls in your new project directory, notice how .env isn't visible. This is because it is a hidden file containing passwords and sensitive info. If you `cat .env` you should be able to see it. 
 
-* Run the following command to see if the nodes are up and running
-> `curl -X GET "localhost:9200/_cat/nodes?v&pretty"`
+***
+<img width="631" height="596" alt="image" src="https://github.com/user-attachments/assets/198e1e56-f06a-494f-807f-bf8a49bb9edb" />
+
+***
+
+## Edit the .env to add the stack version and change the port 
+* Stack version: **9.3.0**
+* add a hashtag on the first port and take the hashtag away from the second port/ip
+
+***
+<img width="440" height="124" alt="image" src="https://github.com/user-attachments/assets/f9101f8a-d4b6-429d-80dd-66247bb8766c" />
+
+***
+
+<img width="279" height="146" alt="image" src="https://github.com/user-attachments/assets/e6842835-b52f-413c-9024-1adf7122ea81" />
+
+***
+
+# Starting, stopping, and or removing the Cluster
+* Start the cluster
+    * `docker-compose up -d`
+* Stopping the cluster
+    * `docker compose down`
+* Removing the cluster
+     * `docker compose down -v`
+
+***
+<img width="837" height="554" alt="image" src="https://github.com/user-attachments/assets/92454336-eb95-45ab-be5a-7632a5950e13" />
+
+***
+
 
 ## Note: 
 * To stop the cluster, run `docker-compose down`. 
@@ -52,6 +64,7 @@ docker run -d --name elasticsearch \
 
 
 References: 
+https://www.elastic.co/docs/deploy-manage/deploy/self-managed/install-elasticsearch-docker-compose
 https://www.elastic.co/guide/en/elasticsearch/reference/7.5/docker.html 
 
 ***
