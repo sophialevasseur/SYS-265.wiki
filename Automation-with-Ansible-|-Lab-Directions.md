@@ -27,10 +27,29 @@
 4. As the deployer user on controller, create an RSA keypair with a passphrase protected private key and using ssh-copy-id, add deployer@controller's public key to the deployer accounts on ansible1 and ansible2.
 
         > Make sure that you are using your deployer acc and not your name acc!!
+        > All on controller01
 
-    * Generate the key (on controller01)
+    * Generate the key:
         * `ssh-keygen`
-    * Copy key to ansible01/02
-        * ssh-copy-id -i ~/.ssh/id_rsa.pub username@hostname
+    * Copy key to ansible01/02:
+        * `ssh-copy-id -i ~/.ssh/id_ed25519 sophia@ansible01-sophia`
+    * Start the agent:
+        * `eval $(ssh-agent)`
+    * Increase the time needed before requiring credentials (This sets it to 4 hours in between)
+        * `ssh-add -t 14400`
+
+***
+<img width="1017" height="231" alt="image" src="https://github.com/user-attachments/assets/68d7b5c2-7f26-49fc-8cfb-e1b7f026c964" />
+
+***
+
+5. Demonstrating passwordless login (Deliverable 4)
+
+***
+<img width="494" height="262" alt="image" src="https://github.com/user-attachments/assets/03d827dd-5b01-4e47-8edd-e3872e7a73a4" />
+
+***
+
+# First Run
 
 
