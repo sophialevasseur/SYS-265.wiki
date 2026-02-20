@@ -279,8 +279,27 @@
 ***
 <img width="511" height="214" alt="image" src="https://github.com/user-attachments/assets/d38ce394-e643-4b77-a2d2-ee1bc04534f8" />
 
+# Adding controller01 to the realm
 
+1. Install realmd 
+    * `sudo apt-get install realmd`
 
+2. Locate the sophia.local realm
+    * `realm discover sophia.local`
 
+***
+<img width="515" height="401" alt="image" src="https://github.com/user-attachments/assets/fb475c14-7e2a-4764-ad7d-683eb496eac2" />
 
+***
 
+3. Download the necessary tools to join: 
+    * `sudo apt-get update`
+    * `sudo apt install sssd sssd-tools libnss-sss libpam-sss adcli samba-common-bin oddjob oddjob-mkhomedir packagekit`
+    * `sudo realm join sophia.local`
+
+***
+<img width="386" height="81" alt="image" src="https://github.com/user-attachments/assets/af6c6b7f-3c2d-4761-b069-83902e133f1d" />
+
+***
+
+### Continue to Part 2 to follow the next steps of the lab!
