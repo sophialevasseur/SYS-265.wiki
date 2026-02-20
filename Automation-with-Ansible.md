@@ -1,5 +1,6 @@
 ### Starting the Environment: 
 * Make sure that before you start up ansible01, ansible02, and controller, take a snapshot of them!
+* **Note**: ansible01 & ansible02 are both Rocky Vms, whereas the controller01 Vm is an Ubuntu system
 
 ***
 <img width="492" height="226" alt="image" src="https://github.com/user-attachments/assets/dc57d572-9d65-4f22-a214-2326723007df" />
@@ -58,7 +59,7 @@
     * controller01-sophia
         * 10.0.5.90/24
 
-### Commands & Actions:
+### Commands & Actions for ansible01 & ansible02:
 * To reach the Linux config settings use the following command: 
 
   > `nmtui`
@@ -118,6 +119,24 @@
 
 6. Repeat this process on ansible02
 
+### Commands and actions for controller01
+
+* As mentioned previously, since controller01 is Ubuntu rather than Rocky, it does not have all of the same processes, such as _nmtui_. 
+
+***
+<img width="343" height="72" alt="image" src="https://github.com/user-attachments/assets/d66cab5a-22aa-46c6-8c00-364eea6fcb70" />
+
+***
+
+* With this in mind, we need to configure the network settings for an Ubuntu system.
+
+1. Edit the networking config file: 
+    * Navigate to the netplan directory
+        * `cd /etc/netplan`
+    * Edit the file: 
+        * `sudo vi 00-installer-config.yaml`
+
+2. 
 
 
 
