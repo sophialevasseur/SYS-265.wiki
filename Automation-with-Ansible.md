@@ -89,15 +89,34 @@
 
 3. Click _Ok_, _Back_, _Set System Hostname_
 
-    * Hostname -> ansible01-sophia.sophia.local
+    * Hostname -> ansible01-sophia 
 
 ***
-<img width="751" height="414" alt="image" src="https://github.com/user-attachments/assets/dd83514c-8a74-4a7e-94bd-e3789e0fab07" />
+<img width="759" height="347" alt="image" src="https://github.com/user-attachments/assets/bc5bee4f-5eb4-4280-a54c-cac78562eafe" />
+***
+
+4. Click _Ok_ then _Quit_
+
+***
+<img width="407" height="410" alt="image" src="https://github.com/user-attachments/assets/3763866f-d687-4a57-b750-aabe4769fc7c" />
 
 ***
 
+5. Restart your network: 
 
+    * `ip addr`
+        * If the new settings aren't there exit out and log back in
+    * `exit`
 
+***
+<img width="1245" height="406" alt="image" src="https://github.com/user-attachments/assets/e607d3b3-068d-4e49-afd6-382fe15e53cf" />
+
+***
+<img width="670" height="159" alt="image" src="https://github.com/user-attachments/assets/e557a5dc-7662-4e9a-84c2-669ed5df4c49" />
+
+***
+
+6. Repeat this process on ansible02
 
 
 
