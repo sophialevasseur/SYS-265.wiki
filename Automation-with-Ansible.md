@@ -58,5 +58,48 @@
     * controller01-sophia
         * 10.0.5.90/24
 
+### Commands & Actions:
 * To reach the Linux config settings use the following command: 
+
   > `nmtui`
+
+1. Click _Edit a connection_, then _Edit_: 
+
+***
+<img width="390" height="395" alt="image" src="https://github.com/user-attachments/assets/fd2eb13c-e88e-4730-b9ef-b1fc886c41e7" />
+
+***
+<img width="498" height="279" alt="image" src="https://github.com/user-attachments/assets/d5c54664-c149-420c-b7cd-27c3cf814e32" />
+***
+
+2. Add the following networking information: 
+ 
+    * Change IPv4 setting from Automatic to **Manual**
+    * IPv4 address -> 10.0.5._/24
+    * Gateway -> 10.0.5.2
+    * DNS Servers -> 10.0.5.5
+    * Search Domains -> sophia.local
+    * Automatically connect -> X
+
+  > Ansible01 Example Config: 
+***
+<img width="906" height="802" alt="image" src="https://github.com/user-attachments/assets/550778fa-3ccf-485a-8ecc-a124426d0cfb" />
+
+***
+
+3. Click _Ok_, _Back_, _Set System Hostname_
+
+    * Hostname -> ansible01-sophia.sophia.local
+
+***
+<img width="751" height="414" alt="image" src="https://github.com/user-attachments/assets/dd83514c-8a74-4a7e-94bd-e3789e0fab07" />
+
+***
+
+
+
+
+
+
+
+
