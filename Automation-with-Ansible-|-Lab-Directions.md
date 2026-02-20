@@ -1,0 +1,36 @@
+### Note: Follow the Automation with Ansible | Environment Setup to prep your vm for the lab!
+
+# Installing Ansible
+1. On controller01-sophia install ansible with the folowing command: 
+    * `sudo apt install ansible sshpass python3-paramiko` 
+
+2. Check the version of ansible with the command below (Deliverable 3) 
+    * `ansible --version`
+
+***
+<img width="660" height="147" alt="image" src="https://github.com/user-attachments/assets/ff6193ed-b223-4b8e-b161-80f6893b9dca" />
+
+***
+
+3. Create the directory and file /etc/sudoers.d/sys265 on all Linux systems (ansible01/02 & controller01)
+
+    * sudo vi /etc/sudoers.d/sys265
+
+        > Add the following lines to the file:
+
+        > Allows the deployer user to elevate without having to use credentials which is necessary for ansible deployments
+***
+<img width="679" height="202" alt="image" src="https://github.com/user-attachments/assets/2e3a4769-fe81-4145-b962-afbce13fbd48" />
+
+***
+
+4. As the deployer user on controller, create an RSA keypair with a passphrase protected private key and using ssh-copy-id, add deployer@controller's public key to the deployer accounts on ansible1 and ansible2.
+
+        > Make sure that you are using your deployer acc and not your name acc!!
+
+    * Generate the key (on controller01)
+        * `ssh-keygen`
+    * Copy key to ansible01/02
+        * ssh-copy-id -i ~/.ssh/id_rsa.pub username@hostname
+
+
