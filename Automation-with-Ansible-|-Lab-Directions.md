@@ -52,25 +52,31 @@
 
 # First Run
 
-        > Setup the following directory hierarchy and inventory file on controller-yourname.  The assumption is that ansible1-yourname and ansible2-yourname resolve via DNS.  Run the ansible ping module.  
+* Setup the following directory hierarchy and inventory file on controller-yourname.  The assumption is that ansible1-yourname and ansible2-yourname resolve via DNS.  Run the ansible ping module.  
 
 ## Commands to run on controller01:
 
-
-    * mkdir -p ansible/roles
-    * cd ansible/
-    * echo ansible01-sophia >> inventory.txt
-    * echo ansible02-sophia >> inventory.txt
-    * cat inventory.txt
-    * ansible all -m ping -i inventory.txt
-
+  * Creates an Ansible directory with a nested roles folder:
+    * `mkdir -p ansible/roles`
+  * Moves into the Ansible working directory:
+    * `cd ansible/`
+  * Adds the host ansible01-sophia to the Ansible inventory file: 
+    * `echo ansible01-sophia >> inventory.txt`
+  * Adds the host ansible02-sophia to the Ansible inventory file: 
+    * `echo ansible02-sophia >> inventory.txt`
+  * Displays the contents of the inventory file to verify hosts:
+    * `cat inventory.txt`
+  * Tests SSH connectivity to all listed hosts using Ansible’s ping module:
+    * `ansible all -m ping -i inventory.txt`
 
 ***
 <img width="1039" height="463" alt="image" src="https://github.com/user-attachments/assets/c60b1f0e-bb15-4a9b-821e-8a01cd6014c7" />
 
 ***
 
+### Deliverable 5.  Provide a screenshot of one of your executed commands (not id)
 
+    * 
 
 
 
