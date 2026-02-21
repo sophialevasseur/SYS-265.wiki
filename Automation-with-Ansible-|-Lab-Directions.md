@@ -102,6 +102,84 @@
 
 ***
 
+## webmin playbook installation
+ * Ansible Galaxy is similar to Docker Hub, and contains a rich set of Ansible scripts.  We are going to use a relatively simple script that installs an administration tool on Rocky server.
+
+* Install with the following command: 
+  * `ansible-galaxy install semuadmin.webmin -p roles/`
+
+***
+<img width="881" height="173" alt="image" src="https://github.com/user-attachments/assets/6e3c97fd-bb85-47ed-9921-f58928f52f4e" />
+
+***
+
+* Configure the inventory so that ansible2 is in the webmin group. Create a playbook called webmin.yml within the roles directory that has the displayed content. Also, YAML formatting is similar to Python regarding spaced indentation style. 
+
+* Move to the roles directory: 
+  * cd roles
+
+* Create a file (the playbook) named webmin.yml: 
+  * sudo vi webmin.yml
+
+* Add the following lines to the playbook: 
+
+***
+<img width="549" height="338" alt="image" src="https://github.com/user-attachments/assets/f9c01b0a-d8e8-45e2-abe4-e9c026217b38" />
+
+***
+
+## Execute the playbook (may take a moment):
+
+* From the Ansible directory, run the following command to execute the playbook: 
+  * `ansible-playbook -i inventory.txt roles/webmin.yml`
+
+***
+<img width="913" height="577" alt="image" src="https://github.com/user-attachments/assets/2cc2b3db-db92-4e2c-95b1-08c9a59e9147" />
+<img width="967" height="391" alt="image" src="https://github.com/user-attachments/assets/3394b6f8-3f45-4fc1-8763-c190a1429feb" />
+
+***
+
+## Login to webmin as root@ansible2
+
+* Navigate to your mgmt01 VM and go to the following website: 
+  * https://ansible02-sophia.local:10000
+
+***
+<img width="828" height="531" alt="image" src="https://github.com/user-attachments/assets/36aff33a-6c1c-4b76-9d77-e4a491b21a0e" />
+
+***
+
+### Deliverable 6.  Provide a screenshot that shows some aspect of Webmin's logged-in interface like the one shown below:
+
+***
+<img width="1340" height="586" alt="image" src="https://github.com/user-attachments/assets/0d50d669-53cc-40c4-bc61-1af95f9351f5" />
+
+***
+
+## Ansible Galaxy
+
+* Head over to galaxy.ansible.com and spend some time looking for roles that are built for your server’s OS family.
+
+* `cd ansible`
+* `vi inventory.txt`
+  * Add [git] above ansible01 as seen in the screenshot below
+
+***
+<img width="526" height="183" alt="image" src="https://github.com/user-attachments/assets/917c059b-94b9-4521-8031-8ffa7e59e430" />
+
+***
+
+* Install command: 
+  * `ansible-galaxy role install mauromedda.ansible_role_git`
+
+***
+<img width="900" height="228" alt="image" src="https://github.com/user-attachments/assets/ffa39633-286d-46d1-b5f6-c6fc9e00a726" />
+
+***
+
+* Config: 
+
+***
 
 
 
