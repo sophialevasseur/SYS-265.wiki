@@ -180,9 +180,19 @@
 * Config: 
 
 ***
+<img width="538" height="168" alt="image" src="https://github.com/user-attachments/assets/f520f529-3b58-4a20-8da2-b9fb241269e9" />
 
+***
 
+* Successful deployment (Deliverable 7): 
 
+***
+<img width="1003" height="236" alt="image" src="https://github.com/user-attachments/assets/bbf75031-b319-47ef-8ed4-d8510a3778bd" />
+
+***
+
+### Deliverable 8: 
+* IDK, imma circle back to this one
 
 
 
