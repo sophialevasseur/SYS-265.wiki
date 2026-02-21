@@ -76,10 +76,31 @@
 
 ### Deliverable 5.  Provide a screenshot of one of your executed commands (not id)
 
-    * 
+  * `ansible all -a hostname -i inventory.txt`
 
+***
+<img width="697" height="136" alt="image" src="https://github.com/user-attachments/assets/b9cef8a4-9867-457a-89f1-ef0b51f302dc" />
 
+***
 
+* Update your inventory to categorize your ansible2 host by type. Then test ping against just the hosts under the [webmin] tag.
+
+    * Move to the Ansible directory:
+        * cd ~/ansible
+    * Edit the inventory.txt file to add webmin below ansible 01:
+        * sudo vi inventory.txt
+
+***
+<img width="323" height="185" alt="image" src="https://github.com/user-attachments/assets/f0c3ed3a-be5e-4a75-ad71-a03ba17d9fd1" />
+
+***
+
+* `ansible webmin -m ping -i inventory.txt`
+
+***
+<img width="712" height="260" alt="image" src="https://github.com/user-attachments/assets/30fd1cda-c265-46f2-a642-38e2d0085d74" />
+
+***
 
 
 
