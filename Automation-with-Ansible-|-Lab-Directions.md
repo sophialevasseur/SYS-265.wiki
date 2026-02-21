@@ -52,4 +52,27 @@
 
 # First Run
 
+        > Setup the following directory hierarchy and inventory file on controller-yourname.  The assumption is that ansible1-yourname and ansible2-yourname resolve via DNS.  Run the ansible ping module.  
+
+## Commands to run on controller01:
+
+    * mkdir -p ansible/roles
+    * cd ansible/
+    * echo ansible01-sophia >> inventory.txt
+    * echo ansible02-sophia >> inventory.txt
+    * cat inventory.txt
+    * ansible all -m ping -i inventory.txt
+
+
+
+
+
+
+
+
+
+
+
+
+
 
