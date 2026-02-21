@@ -56,6 +56,7 @@
 
 ## Commands to run on controller01:
 
+
     * mkdir -p ansible/roles
     * cd ansible/
     * echo ansible01-sophia >> inventory.txt
@@ -63,6 +64,11 @@
     * cat inventory.txt
     * ansible all -m ping -i inventory.txt
 
+
+***
+<img width="1039" height="463" alt="image" src="https://github.com/user-attachments/assets/c60b1f0e-bb15-4a9b-821e-8a01cd6014c7" />
+
+***
 
 
 
