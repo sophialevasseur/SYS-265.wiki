@@ -113,3 +113,27 @@
   -Force
 
 12. Restart-Service sshd
+
+### Deliverable 11
+
+***
+<img width="1473" height="396" alt="image" src="https://github.com/user-attachments/assets/0f893a2c-a654-43cb-853e-e3a48486965a" />
+
+***
+
+## Software deployment using win_chocolatey
+
+***
+<img width="991" height="140" alt="image" src="https://github.com/user-attachments/assets/f7a2a7c8-698d-44a5-ae5e-d07e6de41464" />
+
+***
+
+* Construct a new playbook within the roles directory called windows_software.yml.  This is a simple playbook that uses built-in ansible functionality as opposed to a downloaded role.  The list of tasks below will use a module called [win_chocolatey](https://chocolatey.org/) which is a package manager for Windows similar to apt-get or yum that is becoming more popular in enterprises.
+
+
+
+
+
+
+
+
