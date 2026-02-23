@@ -62,16 +62,54 @@
 
 ***
 
+* SSH Username from mgmt01-sophia: ssh sophia.levasseur-adm@sophia.local@mgmt01-sophia
 
+***
+<img width="1176" height="326" alt="image" src="https://github.com/user-attachments/assets/508c20c3-3bd6-40ab-a457-7ad8299d2376" />
 
+***
 
+## Adding wks01 to the inventory: 
+1. In the inventory.txt file add wks01-sophia under the windows section: 
 
+***
+<img width="614" height="389" alt="image" src="https://github.com/user-attachments/assets/813fd0c6-699f-4207-ada0-84289377dcab" />
 
+***
 
+2. Edit the ansible config file: 
+  * `vi ansible.cfg`
+      * add the following lines 
 
+***
+<img width="788" height="247" alt="image" src="https://github.com/user-attachments/assets/2fa14bde-0abb-4162-948b-2f716a80e85c" />
 
+***
 
+### Download OpenSSH on wks01:
+1. Download the latest release: https://github.com/PowerShell/Win32-OpenSSH/releases
+2. Unblock-File C:\Users\sophia.levasseur-loc\Downloads\OpenSSH-Win64.zip
+3. Expand-Archive C:\Users\sophia.levasseur-loc\Downloads\OpenSSH-Win64.zip "C:\Users\sophia.levasseur-loc\Downloads"
+4. Copy-Item -Recurse C:\Users\sophia.levasseur-loc\Downloads\OpenSSH-Win64\ 'C:\'
+5. &icacls C:\Users\sophia.levasseur-loc\Downloads\OpenSSH-Win64\libcrypto.dll /grant Everyone:RX
+6. &sc.exe config sshd start= auto
+7. &sc.exe config ssh-agent start= auto
+8. &sc.exe start sshd
+9. &sc.exe start ssh-agent
+10. On wks01 open port 22/tcp
+  * `netsh advfirewall firewall add rule name="Open Port 22" dir=in action=allow protocol=TCP localport=22`
+  * `netsh advfirewall firewall add rule name="Open Port 22" dir=out action=allow protocol=TCP localport=22`
 
+***
+<img width="1617" height="324" alt="image" src="https://github.com/user-attachments/assets/9a103478-5c5a-47c0-8fc6-d69c5deab6d4" />
 
+***
 
+11. New-ItemProperty `
+  -Path "HKLM:\SOFTWARE\OpenSSH" `
+  -Name DefaultShell `
+  -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" `
+  -PropertyType String `
+  -Force
 
+12. Restart-Service sshd
