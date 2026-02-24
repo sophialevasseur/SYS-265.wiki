@@ -40,7 +40,6 @@
 
 ***
 
-* You can c
 
 # Group Policy Management: 
 * Create, configure, and Link GPOs with ADs hierarchical structure
