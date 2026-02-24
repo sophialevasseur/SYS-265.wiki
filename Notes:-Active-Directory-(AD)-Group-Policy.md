@@ -1,4 +1,4 @@
-### Notes: 
+### Notes from Ansible Lab: 
 * Ports: 
     * ICMP -> Has no port
     * TCP -> Port 445
@@ -32,10 +32,25 @@
 * Sites train your network topology on how to work
 * Doman is a default policy
 
-
 # Example AD Structure: 
-* There are ****9 GPOs**** in this example (Every color represents a different policy)
+  * There are ****9 GPOs**** in this example (Every color represents a different policy)
 
+***
+**Insert picture from slides**
+
+***
+
+* You can c
+
+# Group Policy Management: 
+* Create, configure, and Link GPOs with ADs hierarchical structure
+
+* **2 default GPO**s in every AD: 1) Domain, and 2) Domain Controllers (Servers w/ AD installed) 
+
+***
+Insert Images from slides
+
+***
 
 
 
