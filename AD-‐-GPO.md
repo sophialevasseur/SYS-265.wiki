@@ -11,7 +11,7 @@
   2. Navigate to Tools 
   3. Select Active Directory Users and Computers
   4. Right-click on _sophia.local_, select _New_, then choose _Organizational Unit_
-  5. Name your OU (Organizational Unit) "**Test Ou**", then click _Ok_ 
+  5. Name your OU (Organizational Unit) "**Test Ou**", uncheck _Protect unit from accidental deletion_, then click _Ok_ 
 
 ***
 <img width="457" height="392" alt="image" src="https://github.com/user-attachments/assets/48cccba0-c825-4ad7-8fe7-4beaa458c558" />
@@ -33,13 +33,37 @@
 
 ***
 
+## Deleting your Test OU
+* If you unchecked the earlier box from deletion protection, you can skip this section and right-click to delete it. 
+
+1. First, we need to remove the protection from the OU. To do this, navigate to the **View** tab, then select _Advanced Features_
+
+***
+<img width="485" height="303" alt="image" src="https://github.com/user-attachments/assets/aec2c482-27d1-48a0-826e-e40e316cf803" />
+
+***
+
+2. This will add a few extra tabs in the Test OU Properties (close tab and refresh page if you don't get them immediately). Click on the **Object** tab and unselect the _Protect object from accidental deletion_ box. Click **Apply**, then **Ok** to affirm.
+
+***
+<img width="429" height="493" alt="image" src="https://github.com/user-attachments/assets/5fcd2ac0-b096-436f-8534-74c5c1f9d48d" />
+
+***
+
+3. Right-click on your OU and select **Delete** then click **Yes**. 
+
+***
+<img width="437" height="188" alt="image" src="https://github.com/user-attachments/assets/75d9d80e-67a0-426e-99da-1e0b614bdfd8" />
+
+***
+
+* Your Test OU should be gone now!
 
 
 
-
-
-
-
+# Resources: 
+  1. How to delete a protected OU in Active Directory
+      * https://stackoverflow.com/questions/16481110/deleting-ous-in-active-directory-users-and-computers
 
 
 
