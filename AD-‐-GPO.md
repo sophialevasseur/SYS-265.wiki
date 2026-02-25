@@ -150,10 +150,13 @@
 ## Deliverable 2.  
 * Screenshot showing WKS01 under regular named account, doing a quick test of the new Share on MGMT under your regular named account on WKS01 displaying regular account, hostname & share with Putty’s .msi in it:
 
+***
+<img width="688" height="447" alt="image" src="https://github.com/user-attachments/assets/6ad2a08c-8500-427f-a536-7a5026c434eb" />
 
-### Quick troubleshoot: 
-* Once I got to the Network Folder on wks I got the following error that file share was turned off on workstation. To fix this I just clicked Click
+***
 
+### SUPER easy troubleshoot: 
+* Once I got to the Network Folder on wks I got the following error that file share was turned off on workstation. To fix this I just clicked _Click to Change..._, then selected _Turn on network discovery and file sharing_.
 
 ***
 <img width="809" height="287" alt="image" src="https://github.com/user-attachments/assets/31790682-1fd8-42f0-a174-f182ee58f64d" />
@@ -168,8 +171,3 @@
 # Resources: 
   1. How to delete a protected OU in Active Directory
       * https://stackoverflow.com/questions/16481110/deleting-ous-in-active-directory-users-and-computers
-
-
-
-
-
