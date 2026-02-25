@@ -195,10 +195,57 @@
 ***
 
   3. Editing the GPO: 
+  * Edit the new GPO by creating a new Software installation, and assign Putty’s .msi package to deploy.
     * Right-click **Deploy SW** and select _edit_
-    * Follow the path of _Deploy SW_ -> _Computer Config_ -> _Policies_ -> _Software Settings_ -> right click _Software installation_ -> _New_ -> _Package_ -> Navigate to your putty file via the share folder -> select the putty.msi file 
+    * Follow the path of _Deploy SW_ -> _Computer Config_ -> _Policies_ -> _Software Settings_ -> right click _Software installation_ -> _New_ -> _Package_ -> Navigate to your putty file via the share folder -> select the putty.msi file and click _Ok_.
 
+***
+<img width="870" height="577" alt="image" src="https://github.com/user-attachments/assets/a8a6a40d-f7fa-47e8-b50b-745097c833c9" />
 
+***
+  
+    * Bypass the warning and stick with the pre-selected option on Deploy Software before clicking _Ok_.
+
+***
+<img width="412" height="284" alt="image" src="https://github.com/user-attachments/assets/c6c46052-f33e-460d-92b2-e3c2401a9dd6" />
+
+***
+<img width="668" height="203" alt="image" src="https://github.com/user-attachments/assets/9c5f52a3-ec18-4e2a-833e-df8b4871dc99" />
+
+***
+
+4. With the new GPO setting, run “gpupdate /force” on WKS01, and then allow the restart when prompted. As always, read the message MS provides to understand why.
+  * On wks01 navigate to CMD and run the command `gpupdate /force`
+
+***
+<img width="1335" height="449" alt="image" src="https://github.com/user-attachments/assets/cc27a397-a081-4b81-87c3-b7e630644afc" />
+
+***
+
+5. Log on WKS01 under your regular named account, and voila ... your new GPO installed Putty.
+
+***
+<img width="561" height="573" alt="image" src="https://github.com/user-attachments/assets/43f0bb6b-e881-46a7-9efb-2c44c789b13e" />
+
+***
+
+### Deliverable 3:  
+* One screenshot of Event Viewer using the GUI displaying the only single System information event log from the source Application Management Group Policy which validates “The install of application PuTTY release 0.80 (64-bit) from policy Deploy SW succeeded” on WKS01.
+
+***
+<img width="884" height="285" alt="image" src="https://github.com/user-attachments/assets/9881d745-12f2-484a-bc2d-f34f254d97e6" />
+
+***
+
+* One screenshot of Powershell displaying the only single System information event log from source Application Management Group Policy which validates “The install of application PuTTY release 0.80 (64-bit) from policy Deploy SW succeeded” on WKS01. 
+
+* Run the below command to see confirm on PowerShell what we saw on Event Viewer:
+        * `Get-EventLog -LogName System -InstanceID 301`
+
+***
+<img width="1155" height="229" alt="image" src="https://github.com/user-attachments/assets/5363f471-6787-4ff6-b25f-b1bd0b04bc90" />
+
+***
 
 
 # Resources: 
