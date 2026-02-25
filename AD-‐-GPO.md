@@ -79,8 +79,8 @@
 * Commands to create another OU, move wks01/ our named acc to it, then delete the Test OU (I deleted mine manually but will add the script for how to do it: 
 
   * `New-ADOrganizationalUnit -Name 'Software Deploy' -ProtectedFromAccidentalDeletion $FALSE`
-  * `Move-ADobject 'CN=sophia.levasseur-adm,OU=Users,DC=sophia,DC=local' -TargetPath 'OU=Software Deploy,DC=sophia,DC=local'`
-  * `Move-ADobject 'CN=wks01-sophia,OU=Computers,DC=sophia,DC=local' -TargetPath 'OU=Software Deploy,DC=sophia,DC=local'`
+  * `Move-ADobject 'CN=sophia levasseur,CN=Users,DC=sophia,DC=local' -TargetPath 'OU=Software Deploy,DC=sophia,DC=local'`
+  * `Move-ADobject 'CN=wks01-sophia,CN=Computers,DC=sophia,DC=local' -TargetPath 'OU=Software Deploy,DC=sophia,DC=local'`
   * `Remove-ADOrganizationalUnit -Identity "OU=Test OU,DC=sophia,DC=local" -Recursive -Confirm:$false`
 
 
