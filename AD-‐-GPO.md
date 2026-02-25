@@ -33,8 +33,8 @@
 
 ***
 
-## Deleting your Test OU
-* If you unchecked the earlier box from deletion protection, you can skip this section and right-click to delete it. 
+## Fixing Test OU accidental deletion permissions: 
+* If you unchecked the earlier box for deletion protection, you can skip this section. 
 
 1. First, we need to remove the protection from the OU. To do this, navigate to the **View** tab, then select _Advanced Features_
 
@@ -50,14 +50,7 @@
 
 ***
 
-3. Right-click on your OU and select **Delete** then click **Yes**. 
-
-***
-<img width="437" height="188" alt="image" src="https://github.com/user-attachments/assets/75d9d80e-67a0-426e-99da-1e0b614bdfd8" />
-
-***
-
-* Your Test OU should be gone now!
+* Your Test OU should be set to delete via PowerShell commands!
 
 # Creating an OU via PowerShell on AD01: 
 * To use PowerShell using ad01, navigate to All Servers on _Server Manager_, right-click **ad01**, select _Windows Powershell_.
@@ -111,6 +104,45 @@
 <img width="407" height="252" alt="image" src="https://github.com/user-attachments/assets/2910f8b0-1482-4324-9790-eafa504cfedc" />
 
 ***
+
+3. Scroll to the _Server Roles_ page and select the following roles before finishing the installation: 
+  * This installation allows us to use mgmt01 as a share location 
+
+
+***
+<img width="590" height="519" alt="image" src="https://github.com/user-attachments/assets/e9dbbc6f-800b-44d7-a5d9-1635eee89dc5" />
+
+***
+
+4. Go to _Server Manager_ -> _File and Storage Services_ -> _Shares_ -> right click to make a _New Share_. This will show the _New Share Wizard_. 
+
+***
+<img width="702" height="385" alt="image" src="https://github.com/user-attachments/assets/5d8e8b50-35a2-482e-b881-d0ced8e355b4" />
+
+***
+
+5. In the New Share Wizard, select _SMB Share - Quick_. Ensure your mgmt01 server is selected. Make the share name **Software**. Click through then Create the new share!
+
+***
+<img width="457" height="273" alt="image" src="https://github.com/user-attachments/assets/cfc1145b-67c2-44a4-9a6d-35b4ba8bc84e" />
+
+***
+<img width="464" height="200" alt="image" src="https://github.com/user-attachments/assets/b97c16af-308f-40b7-b93c-b09b5d5dbaf2" />
+
+***
+<img width="545" height="366" alt="image" src="https://github.com/user-attachments/assets/2d206ec4-9d7d-4fe3-b66b-4882fb660868" />
+
+***
+<img width="515" height="145" alt="image" src="https://github.com/user-attachments/assets/024312ed-c9ac-4f70-b994-bedc0565262b" />
+
+***
+
+
+
+
+
+
+
 
 
 
