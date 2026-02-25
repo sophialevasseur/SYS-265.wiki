@@ -59,6 +59,39 @@
 
 * Your Test OU should be gone now!
 
+# Creating an OU via PowerShell on AD01: 
+* To use PowerShell using ad01, navigate to All Servers on _Server Manager_, right-click **ad01**, select _Windows Powershell_.
+
+***
+<img width="840" height="369" alt="image" src="https://github.com/user-attachments/assets/bbe4341d-c70a-4021-bf82-deddd28e1ea8" />
+
+***
+<img width="577" height="156" alt="image" src="https://github.com/user-attachments/assets/4007b2ca-9010-4323-b12b-70b9eac93876" />
+
+***
+
+## Deliverable 1.  Screenshot showing only your Powershell commands & output on AD01 via MGMT01:
+  1. Creating another OU called Software Deploy under your domain.local 
+  2. Moving WKS01 and your regular named account into it, and then
+  3. Deleting the Test OU 
+  4. Extra Cyber Karma if you successfully craft this within an optional .ps1 script.
+
+* Commands to create another OU, move wks01/ our named acc to it, then delete the Test OU (I deleted mine manually but will add the script for how to do it: 
+
+  * `New-ADOrganizationalUnit -Name 'Software Deploy' -ProtectedFromAccidentalDeletion $FALSE`
+  * `Move-ADobject 'CN=sophia.levasseur-adm,OU=OU_name,DC=domain,DC=domain(local)' -TargetPath 'OU=new_ou,DC=domain,DC=domain(local)'`
+  * `Move-ADobject 'CN=wks01-sophia,OU=OU_name,DC=domain,DC=domain(local)' -TargetPath 'OU=new_ou,DC=domain,DC=domain(local)'`
+  * `Remove-ADOrganizationalUnit -Identity "OU=OU_name,DC=domain,DC=domain(local)" -Recursive -Confirm:$false`
+
+
+
+
+
+
+
+
+
+
 
 
 # Resources: 
