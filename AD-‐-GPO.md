@@ -84,7 +84,35 @@
   * `Remove-ADOrganizationalUnit -Identity "OU=Test OU,DC=sophia,DC=local" -Recursive -Confirm:$false`
 
 
- 
+***
+<img width="1333" height="182" alt="image" src="https://github.com/user-attachments/assets/97819c3e-88ca-4af6-936b-a0e21806b6ed" />
+
+***
+
+* After deliverable 1, the ad users and computers environment should have a new OU named software deploy with wks01 and your admin user in it: 
+
+***
+<img width="692" height="328" alt="image" src="https://github.com/user-attachments/assets/c7fdc6e3-adda-4be5-966c-3c3b569b46e4" />
+
+***
+
+# Deploying Software via GPO
+1. One popular GPO feature is deploying software across an AD domain. On MGMT01, download the current Putty x64-bit Windows Installer Package.
+
+***
+<img width="654" height="533" alt="image" src="https://github.com/user-attachments/assets/e660ead0-6ea2-43e5-85d9-369cb07f1e42" />
+
+***
+
+2. Next, create a Share on MGMT01 named ‘Software’ and place Putty’s .msi in it, so users and computers (via GPO) can access & install it shortly.
+  * First we need to fix the permissions on mgmt01. Go to _Server Manager_, navigate to _All Servers_, right-click on **mgmt01**, then select _Add Roles and Features_. This will open the _Add Roles and Features Wizard_. 
+
+***
+<img width="407" height="252" alt="image" src="https://github.com/user-attachments/assets/2910f8b0-1482-4324-9790-eafa504cfedc" />
+
+***
+
+
 
 
 
