@@ -137,11 +137,28 @@
 
 ***
 
+6. Adding the putty file to the new share: 
+  1. Copy the putty.msi file
+  2. In _Server Manager_, navigate to the newly created _Software_ share, right-click and select **Open Share**.
+  3. Paste putty into the share
+
+***
+<img width="421" height="201" alt="image" src="https://github.com/user-attachments/assets/f9e2bff5-7e5f-40d9-b9c2-e567eb28f28b" />
+
+***
+
+## Deliverable 2.  
+* Screenshot showing WKS01 under regular named account, doing a quick test of the new Share on MGMT under your regular named account on WKS01 displaying regular account, hostname & share with Putty’s .msi in it:
 
 
+### Quick troubleshoot: 
+* Once I got to the Network Folder on wks I got the following error that file share was turned off on workstation. To fix this I just clicked Click
 
 
+***
+<img width="809" height="287" alt="image" src="https://github.com/user-attachments/assets/31790682-1fd8-42f0-a174-f182ee58f64d" />
 
+***
 
 
 
