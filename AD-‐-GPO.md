@@ -163,7 +163,40 @@
 
 ***
 
+# Navigating GPOs
+* Via Group Policy Management feature on MGMT (You may need to install this), create a new GPO named ‘Deploy SW’ within the Software Deploy OU.
 
+## Installing Group Policy Management
+  1. Navigate to Server Manager -> Add Roles and Features 
+    * Server Selection
+      * Select mgmt01
+    * Features
+      * Group Policy Management
+  2. Install
+
+***
+<img width="560" height="285" alt="image" src="https://github.com/user-attachments/assets/3365120a-aee7-4083-995b-c54c59acf2c6" />
+
+***
+
+## Creating a GPO
+  1. Navigate to _Server Manager_ -> _Tools_ -> _Group Policy Management_. Once in GPO follow the path _Group Policy Management_ -> _Forest: sophia.local_ -> _Domains_ -> _sophia.local_ -> right-click _Software Deploy_ and select _Create a GPO in this domain, and Link it here..._.
+
+***
+<img width="560" height="318" alt="image" src="https://github.com/user-attachments/assets/f9cfa887-5c12-4f99-8631-a84717bf9120" />
+
+***
+
+  2. Name the new GPO **Deploy SW** and click _Ok_.
+
+***
+<img width="526" height="192" alt="image" src="https://github.com/user-attachments/assets/02df6b2e-834c-4e44-bff0-74e692b6c30d" />
+
+***
+
+  3. Editing the GPO: 
+    * Right-click **Deploy SW** and select _edit_
+    * Follow the path of _Deploy SW_ -> _Computer Config_ -> _Policies_ -> _Software Settings_ -> right click _Software installation_ -> _New_ -> _Package_ -> Navigate to your putty file via the share folder -> select the putty.msi file 
 
 
 
