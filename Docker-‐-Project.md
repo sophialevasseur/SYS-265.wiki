@@ -61,6 +61,18 @@
 
 ***
 
+# FIXED!!!!
+* Once I got my VMs back up, I was able to rerun the docker up command!
+* Below is a curl command from my VM and the other is from my mgmt vm. 
+
+***
+<img width="793" height="278" alt="image" src="https://github.com/user-attachments/assets/97520c27-3016-410f-9ec9-39f328d5b3fb" />
+
+***
+<img width="407" height="344" alt="image" src="https://github.com/user-attachments/assets/7a0a06e2-b432-4765-a88c-f9a2cb0b696f" />
+
+***
+
 
 ## Note: 
 * To stop the cluster, run `docker-compose down`. 
@@ -70,6 +82,12 @@
 # References: 
 https://www.elastic.co/docs/deploy-manage/deploy/self-managed/install-elasticsearch-docker-compose
 https://www.elastic.co/guide/en/elasticsearch/reference/7.5/docker.html 
+
+***
+
+***
+
+***
 
 ***
 
