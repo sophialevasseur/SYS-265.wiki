@@ -28,15 +28,17 @@ If you understand this, then provide a uniquely funny cat joke at the very begin
 ## Group 01 - System Administration
 
   1. Ensure htop is installed on Ansible01 and Ansible02
+   
   2. Create a local support user named springadmin on Rocky servers
 
-System Hardening
+_System Hardening_
 
   3. Disable root SSH login on Rocky servers
   
   4. Ensure password authentication in SSH is disabled on Rocky servers
+    
 
-AD DS GPO Hardening 
+_AD DS GPO Hardening_ 
 
   5. Disable Control Panel on domain joined Windows hosts
   
@@ -116,6 +118,71 @@ _AD DS GPO Hardening_
 
   7. Disable access to the command prompt and batch files on Windows hosts
 
+# 6 Elements: 
+1. System Administration
+
+  * Element 1: Ensure htop is installed on Rocky servers
+
+    * `sudo dnf install epel-release -y`
+
+    * `sudo dnf install htop -y`
+
+***
+<img width="1036" height="523" alt="image" src="https://github.com/user-attachments/assets/fa9746dd-1f43-4a08-9e2c-8d6f6aa005a8" />
+
+***
+
+  * Element 2: Create local support user springadmin on Rocky servers
+    
+    * `sudo useradd -m springadmin`
+
+    * `id springadmin`
+
+***
+<img width="410" height="60" alt="image" src="https://github.com/user-attachments/assets/b94c3306-a39a-457a-ac1a-301dbb1dc074" />
+
+***
+
+2. System Hardening
+
+  * Element 3: Disable root SSH login on Rocky servers
+
+    * `sudo nano /etc/ssh/sshd_config`
+
+    * `sudo systemctl restart sshd`
+
+***
+<img width="141" height="74" alt="image" src="https://github.com/user-attachments/assets/1b14318a-9bb0-4461-bd78-961f5ef92838" />
+
+***
+
+  * Element 4: Remove telnet package from Rocky servers if present
+
+    * `sudo dnf remove telnet -y`
+
+3. AD DS GPO Hardening
+
+  * Element 5: Disable Control Panel on MGMT01 and WKS01
+
+    * In PowerShell cmd run: 
+
+      * `reg add "HKLM\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer" /v NoControlPanel /t REG_DWORD /d 1 /f`
+
+    * Verify with the following command that it worked: 
+
+      * `reg query "HKLM\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer" /v NoControlPanel`
+
+    * Element 6: Disable Command Prompt on MGMT01 and WKS01
+
+* Why choose these elements? 
+  * They do not require GPMC
+  * They are easy to automate with Ansible
+  * They are easy to verify with either command output or registry screenshots
+  * They avoid giant updates, BitLocker, and messy firewall work
+
+# Playbook: 
+
+* Insert a link and screenshot of your playbook*******************************************************
 
 
 
