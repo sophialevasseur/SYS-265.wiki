@@ -172,6 +172,11 @@ _AD DS GPO Hardening_
 
       * `reg query "HKLM\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer" /v NoControlPanel`
 
+***
+<img width="673" height="95" alt="image" src="https://github.com/user-attachments/assets/60d9691f-96b3-42fb-bfd4-33d7d858b9ab" />
+
+***
+
   * Element 6: Disable Command Prompt on MGMT01 and WKS01
 
     * In PowerShell cmd run: 
@@ -182,6 +187,12 @@ _AD DS GPO Hardening_
 
       * `reg query "HKLM\Software\Policies\Microsoft\Windows\System" /v DisableCMD`
 
+***
+<img width="662" height="139" alt="image" src="https://github.com/user-attachments/assets/f5be6ef7-9f74-48b7-8606-da8b4cdf5f1d" />
+
+***
+
+
 * Why choose these elements? 
   * They do not require GPMC
   * They are easy to automate with Ansible
@@ -189,6 +200,7 @@ _AD DS GPO Hardening_
   * They avoid giant updates, BitLocker, and messy firewall work
 
 # Playbook: 
+
 
 * Insert a link and screenshot of your playbook*******************************************************
 
