@@ -172,7 +172,15 @@ _AD DS GPO Hardening_
 
       * `reg query "HKLM\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer" /v NoControlPanel`
 
-    * Element 6: Disable Command Prompt on MGMT01 and WKS01
+  * Element 6: Disable Command Prompt on MGMT01 and WKS01
+
+    * In PowerShell cmd run: 
+
+      * `reg add "HKLM\Software\Policies\Microsoft\Windows\System" /v DisableCMD /t REG_DWORD /d 1 /f`
+
+    * Verify with the following command that it worked: 
+
+      * `reg query "HKLM\Software\Policies\Microsoft\Windows\System" /v DisableCMD`
 
 * Why choose these elements? 
   * They do not require GPMC
