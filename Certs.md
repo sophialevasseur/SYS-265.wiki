@@ -1,0 +1,53 @@
+# Installing a CA
+## Make your -adm user an Enterprise Admin: 
+1. In Server Manager, navigate to Tools -> Active Directory Users and Computers -> Users and then select your -adm
+2. Go to the Member of tab and click add
+3. Enter Enterprise Admin and click Check Names
+4. Apply the changes and exit out
+
+***
+<img width="321" height="206" alt="image" src="https://github.com/user-attachments/assets/632f2421-4392-4304-be59-0bef2367466b" />
+
+***
+
+## Installation:
+1. On the Server Manager dashboard, under Configure this local Server, click Add Roles and Features
+2. Under the Server Selection tab, make sure you select ad01 and NOT mgmt01
+3. Under the Server Roles tab, select Active Directory Certificate Services
+  * This will add another tab called AD CS in the wizard
+4. Click through and install
+
+***
+<img width="431" height="206" alt="image" src="https://github.com/user-attachments/assets/8ea52b7f-09e5-487b-af27-0cc0f57d3d50" />
+
+***
+<img width="449" height="251" alt="image" src="https://github.com/user-attachments/assets/5af81310-b058-4749-88b9-6d198c44aa14" />
+
+***
+
+## Configuring the Cert: 
+1. On your dashboard, you should see a warning sign next to your flag signaling you to configure your new cert. Click it to bring you to a new wizard
+  * Credentials- Enter your Enterprise Adm info with this format (DOMAIN\user.name-adm) -> (SOPHIA\sophia.levasseur-adm)
+  * Role Services- select **Certification Authority**
+  * Setup Type- Enterprise CA
+  * CA Type- Root CA
+  * Private Key- Create a new private key
+  * Cryptography- Algorythm: SHA512 Key Length: 4096
+  * CA Name- sophia-ad01
+
+***
+<img width="647" height="318" alt="image" src="https://github.com/user-attachments/assets/f19f72a4-d6d3-440a-bf1f-ded83d545cea" />
+
+***
+
+
+
+
+
+
+
+
+
+
+
+
