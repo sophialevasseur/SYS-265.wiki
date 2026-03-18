@@ -68,6 +68,11 @@
 
 4. Reconfigure the CA again by going to the Server Manager Dashboard, clicking the flag, and select the option to configure the CA
 
+***
+<img width="717" height="152" alt="image" src="https://github.com/user-attachments/assets/0c7566c3-3465-4fe9-934a-94a653fda9d6" />
+
+***
+
 
 
 
