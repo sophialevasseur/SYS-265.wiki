@@ -27,19 +27,46 @@
 
 ## Configuring the Cert: 
 1. On your dashboard, you should see a warning sign next to your flag signaling you to configure your new cert. Click it to bring you to a new wizard
-  * Credentials- Enter your Enterprise Adm info with this format (DOMAIN\user.name-adm) -> (SOPHIA\sophia.levasseur-adm)
-  * Role Services- select **Certification Authority**
-  * Setup Type- Enterprise CA
-  * CA Type- Root CA
-  * Private Key- Create a new private key
-  * Cryptography- Algorythm: SHA512 Key Length: 4096
-  * CA Name- sophia-ad01
+    * Credentials- Enter your Enterprise Adm info with this format (DOMAIN\user.name-adm) -> (SOPHIA\sophia.levasseur-adm)
+    * Role Services- select **Certification Authority**
+    * Setup Type- Enterprise CA
+    * CA Type- Root CA
+    * Private Key- Create a new private key
+    * Cryptography- Algorythm: SHA512 Key Length: 4096
+    * CA Name- Sophia's Root CA
+    * Validity Period- 7 years
+    * Confirm the Configuration
 
 ***
 <img width="647" height="318" alt="image" src="https://github.com/user-attachments/assets/f19f72a4-d6d3-440a-bf1f-ded83d545cea" />
 
 ***
+<img width="738" height="464" alt="image" src="https://github.com/user-attachments/assets/25d14def-87fd-44a5-a0f8-7e0cb9a9e190" />
 
+***
+
+## Adding AD CS tools feature to mgmt01
+1. On the Server Manager dashboard, under Configure this local Server, click Add Roles and Features\
+    * Server Selection- mgmt01-sophia
+    * Features- Active Directory Certificate Services Tool (look at screenshot for exact path)
+    * Confirmation- Install
+
+***
+<img width="432" height="200" alt="image" src="https://github.com/user-attachments/assets/d36c6c48-032c-488a-a0b3-f66b404acc89" />
+
+***
+
+### Troubleshooting: 
+    * My certificate was installed but the actual Certificate Services Windows service (CertSvc) was never installed or is corrupted
+
+1. In PowerShell remove the broken CA Role: 
+  * `Uninstall-WindowsFeature ADCS-Cert-Authority`
+
+2. Reboot the VM
+3. After reboot, reinstall the role and management tools
+  * `Install-WindowsFeature ADCS-Cert-Authority -IncludeManagementTools`
+
+4. Reconfigure the CA again by going to the Server Manager Dashboard, clicking the flag, and select the option to configure the CA
 
 
 
