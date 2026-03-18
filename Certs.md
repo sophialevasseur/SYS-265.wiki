@@ -57,14 +57,27 @@
 ***
 
 ### Troubleshooting: 
-    * My certificate was installed but the actual Certificate Services Windows service (CertSvc) was never installed or is corrupted
+  * My certificate was installed but the actual Certificate Services Windows service (CertSvc) was never installed or is corrupted
 
 1. In PowerShell remove the broken CA Role: 
   * `Uninstall-WindowsFeature ADCS-Cert-Authority`
 
-2. Reboot the VM
-3. After reboot, reinstall the role and management tools
-  * `Install-WindowsFeature ADCS-Cert-Authority -IncludeManagementTools`
+2. DELETE leftover CA config
+  * certutil -dsdel "Sophia's Root CA"
+
+3. Delete local CA database + logs
+  * Go to C:\Windows\System32\CertLog and delete everything inside
+
+4. Remove leftover private keys
+  * certutil -key
+  * certutil -delkey "Sophia's Root CA"
+
+5. Clean registry in regedit
+  * HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\CertSvc
+    * Delete this key if it still exists
+
+6. Reboot.
+
 
 4. Reconfigure the CA again by going to the Server Manager Dashboard, clicking the flag, and select the option to configure the CA
 
