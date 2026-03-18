@@ -58,6 +58,12 @@
 
 ### Troubleshooting: 
   * My certificate was installed but the actual Certificate Services Windows service (CertSvc) was never installed or is corrupted
+1. dism /online /get-features | findstr /i cert
+2. dism /online /disable-feature /featurename:ADCS-Cert-Authority /remove
+3. reboot
+4. Get-WindowsFeature ADCS-Cert-Authority
+
+***
 
 1. In PowerShell remove the broken CA Role: 
   * `Uninstall-WindowsFeature ADCS-Cert-Authority`
