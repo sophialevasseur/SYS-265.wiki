@@ -100,9 +100,33 @@
 
 ***
 
+## Root CA's Properties: 
+1. Navigate to Server Manager -> Tools -> Certificate Authority and then right-click the CA to open the properties tab
+2. Select Certificate 0 (Your root CA) and click View Certificate
+3. Go to the **Details** tab, select **Copy to File...**, this will bring you to the Certificate Export Wizard
+4. Wizard Selections: 
+  * Export File Format -> DER encoded binary
+  * Browse -> Sophia's Root CA
+  * Select Finish
 
+***
+<img width="638" height="851" alt="image" src="https://github.com/user-attachments/assets/7d8df494-2a77-4d59-831c-7234577bf3e9" />
 
+***
+<img width="317" height="400" alt="image" src="https://github.com/user-attachments/assets/55d5a024-588f-4df0-8c62-e237d5278925" />
 
+***
+<img width="874" height="820" alt="image" src="https://github.com/user-attachments/assets/3a8c13b1-442e-494e-920a-14ca07a1ce57" />
+
+***
+
+### Deliverable 1: 
+* Screenshot of Root CA’s certificate.
+
+***
+<img width="1243" height="809" alt="image" src="https://github.com/user-attachments/assets/63e04f8f-a58c-4200-84fa-ecaf10486dd5" />
+
+***
 
 
 
