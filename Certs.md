@@ -15,6 +15,7 @@
 2. Under the Server Selection tab, make sure you select ad01 and NOT mgmt01
 3. Under the Server Roles tab, select Active Directory Certificate Services
   * This will add another tab called AD CS in the wizard
+
 4. Click through and install
 
 ***
@@ -28,13 +29,21 @@
 ## Configuring the Cert: 
 1. On your dashboard, you should see a warning sign next to your flag signaling you to configure your new cert. Click it to bring you to a new wizard
     * Credentials- Enter your Enterprise Adm info with this format (DOMAIN\user.name-adm) -> (SOPHIA\sophia.levasseur-adm)
+
     * Role Services- select **Certification Authority**
+
     * Setup Type- Enterprise CA
+
     * CA Type- Root CA
+
     * Private Key- Create a new private key
+
     * Cryptography- Algorythm: SHA512 Key Length: 4096
+
     * CA Name- Sophia's Root CA
+
     * Validity Period- 7 years
+
     * Confirm the Configuration
 
 ***
@@ -48,7 +57,9 @@
 ## Adding AD CS tools feature to mgmt01
 1. On the Server Manager dashboard, under Configure this local Server, click Add Roles and Features\
     * Server Selection- mgmt01-sophia
+
     * Features- Active Directory Certificate Services Tool (look at screenshot for exact path)
+
     * Confirmation- Install
 
 ***
@@ -58,7 +69,9 @@
 
 ### Troubleshooting: 
   * Troubleshooting steps not listed in correct order but these were some of the commands I attempted:
+
   * My certificate was installed but the actual Certificate Services Windows service (CertSvc) was never installed or is corrupted
+
 1. dism /online /get-features | findstr /i cert
 2. dism /online /disable-feature /featurename:ADCS-Cert-Authority /remove
 3. reboot
@@ -77,6 +90,7 @@
 
 4. Remove leftover private keys
   * certutil -key
+
   * certutil -delkey "Sophia's Root CA"
 
 5. Clean registry in regedit
@@ -106,7 +120,9 @@
 3. Go to the **Details** tab, select **Copy to File...**, this will bring you to the Certificate Export Wizard
 4. Wizard Selections: 
   * Export File Format -> DER encoded binary
+
   * Browse -> Sophia's Root CA
+
   * Select Finish
 
 ***
@@ -125,6 +141,43 @@
 
 ***
 <img width="1243" height="809" alt="image" src="https://github.com/user-attachments/assets/63e04f8f-a58c-4200-84fa-ecaf10486dd5" />
+
+***
+
+# Installing a Sub-ordinate CA
+1. We are going to start with adding the AD CS roles on MGMT01. Navigate to Server Manager -> Dashboard -> Add Roles and Features
+2. Wizard selection Options: 
+  * Before you begin -> next
+  
+  * Installation type -> role based (default)
+
+  * Server Selection -> mgmt01
+
+  * Server Roles -> **Active Directory Certificate Authority** & **Certification Authority Web Enrollment** (view screenshot for clarification of where it is)
+
+  * Features -> Default
+
+  * Confirmation -> Install
+
+***
+<img width="269" height="191" alt="image" src="https://github.com/user-attachments/assets/efb8f58a-9916-4cc5-b762-9eb29fc634da" />
+
+***
+
+## Configuring the AD CS 
+1. On your Server Manager Dashboard, you click the notice for "post deployment configuration" under the flag.
+2. Wizard Selection instructions: 
+  * Credentials -> Enter credentials
+
+  * Role Services -> **Certification Authority** & **Certification Authority Web Enrollment**
+
+  * 
+  
+
+
+
+***
+<img width="593" height="237" alt="image" src="https://github.com/user-attachments/assets/695b48a0-2886-4f70-8392-dc3a6d0436d8" />
 
 ***
 
