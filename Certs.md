@@ -57,6 +57,7 @@
 ***
 
 ### Troubleshooting: 
+  * Troubleshooting steps not listed in correct order but these were some of the commands I attempted:
   * My certificate was installed but the actual Certificate Services Windows service (CertSvc) was never installed or is corrupted
 1. dism /online /get-features | findstr /i cert
 2. dism /online /disable-feature /featurename:ADCS-Cert-Authority /remove
@@ -89,6 +90,13 @@
 
 ***
 <img width="717" height="152" alt="image" src="https://github.com/user-attachments/assets/0c7566c3-3465-4fe9-934a-94a653fda9d6" />
+
+***
+### Success
+* Here is where you should be at this point:
+
+***
+<img width="440" height="175" alt="image" src="https://github.com/user-attachments/assets/e7c35597-b395-40ca-b5c7-2afc59e0e639" />
 
 ***
 
