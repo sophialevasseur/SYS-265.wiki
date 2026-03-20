@@ -14,7 +14,7 @@
 1. On the Server Manager dashboard, under Configure this local Server, click Add Roles and Features
 2. Under the Server Selection tab, make sure you select ad01 and NOT mgmt01
 3. Under the Server Roles tab, select Active Directory Certificate Services
-  * This will add another tab called AD CS in the wizard
+    * This will add another tab called AD CS in the wizard
 
 4. Click through and install
 
@@ -68,9 +68,9 @@
 ***
 
 ### Troubleshooting: 
-  * Troubleshooting steps not listed in correct order but these were some of the commands I attempted:
+    * Troubleshooting steps not listed in correct order but these were some of the commands I attempted:
 
-  * My certificate was installed but the actual Certificate Services Windows service (CertSvc) was never installed or is corrupted
+    * My certificate was installed but the actual Certificate Services Windows service (CertSvc) was never installed or is corrupted
 
 1. dism /online /get-features | findstr /i cert
 2. dism /online /disable-feature /featurename:ADCS-Cert-Authority /remove
@@ -80,22 +80,22 @@
 ***
 
 1. In PowerShell remove the broken CA Role: 
-  * `Uninstall-WindowsFeature ADCS-Cert-Authority`
+    * `Uninstall-WindowsFeature ADCS-Cert-Authority`
 
 2. DELETE leftover CA config
-  * certutil -dsdel "Sophia's Root CA"
+    * certutil -dsdel "Sophia's Root CA"
 
 3. Delete local CA database + logs
-  * Go to C:\Windows\System32\CertLog and delete everything inside
+    * Go to C:\Windows\System32\CertLog and delete everything inside
 
 4. Remove leftover private keys
-  * certutil -key
+    * certutil -key
 
-  * certutil -delkey "Sophia's Root CA"
+    * certutil -delkey "Sophia's Root CA"
 
 5. Clean registry in regedit
-  * HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\CertSvc
-    * Delete this key if it still exists
+    * HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\CertSvc
+      * Delete this key if it still exists
 
 6. Reboot.
 
@@ -119,11 +119,11 @@
 2. Select Certificate 0 (Your root CA) and click View Certificate
 3. Go to the **Details** tab, select **Copy to File...**, this will bring you to the Certificate Export Wizard
 4. Wizard Selections: 
-  * Export File Format -> DER encoded binary
+    * Export File Format -> DER encoded binary
 
-  * Browse -> Sophia's Root CA
+    * Browse -> Sophia's Root CA
 
-  * Select Finish
+    * Select Finish
 
 ***
 <img width="638" height="851" alt="image" src="https://github.com/user-attachments/assets/7d8df494-2a77-4d59-831c-7234577bf3e9" />
@@ -147,17 +147,17 @@
 # Installing a Sub-ordinate CA
 1. We are going to start with adding the AD CS roles on MGMT01. Navigate to Server Manager -> Dashboard -> Add Roles and Features
 2. Wizard selection Options: 
-  * Before you begin -> next
+    * Before you begin -> next
   
-  * Installation type -> role based (default)
+    * Installation type -> role based (default)
 
-  * Server Selection -> mgmt01
+    * Server Selection -> mgmt01
 
-  * Server Roles -> **Active Directory Certificate Authority** & **Certification Authority Web Enrollment** (view screenshot for clarification of where it is)
+    * Server Roles -> **Active Directory Certificate Authority** & **Certification Authority Web Enrollment** (view screenshot for clarification of where it is)
 
-  * Features -> Default
+    * Features -> Default
 
-  * Confirmation -> Install
+    * Confirmation -> Install
 
 ***
 <img width="269" height="191" alt="image" src="https://github.com/user-attachments/assets/efb8f58a-9916-4cc5-b762-9eb29fc634da" />
@@ -167,9 +167,9 @@
 ## Configuring the AD CS 
 1. On your Server Manager Dashboard, you click the notice for "post deployment configuration" under the flag.
 2. Wizard Selection instructions: 
-  * Credentials -> Enter credentials
+    * Credentials -> Enter credentials
 
-  * Role Services -> **Certification Authority** & **Certification Authority Web Enrollment**
+    * Role Services -> **Certification Authority** & **Certification Authority Web Enrollment**
 
   * 
   
