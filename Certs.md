@@ -76,6 +76,7 @@
 2. dism /online /disable-feature /featurename:ADCS-Cert-Authority /remove
 3. reboot
 4. Get-WindowsFeature ADCS-Cert-Authority
+5. Install-WindowsFeature ADCS-Cert-Authority -IncludeManagementTools
 
 ***
 
