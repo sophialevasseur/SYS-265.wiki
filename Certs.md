@@ -175,13 +175,21 @@
   * 
   
 
-
-
 ***
 <img width="593" height="237" alt="image" src="https://github.com/user-attachments/assets/695b48a0-2886-4f70-8392-dc3a6d0436d8" />
 
 ***
+<img width="1184" height="881" alt="image" src="https://github.com/user-attachments/assets/aa96ad77-c0bc-47d1-9f2a-0742c07932ce" />
 
+***
+<img width="1084" height="694" alt="image" src="https://github.com/user-attachments/assets/1ea0d08e-4e90-48b4-ae03-96044f60cec7" />
+
+***
+<img width="578" height="507" alt="image" src="https://github.com/user-attachments/assets/34fa0a78-fafb-40d6-b9df-0847635f2569" />
+
+***
+
+# Configuring Certs
 
 
 
