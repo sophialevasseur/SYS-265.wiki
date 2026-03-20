@@ -190,6 +190,18 @@
 ***
 
 # Configuring Certs
+* 
+
+***
+<img width="923" height="609" alt="image" src="https://github.com/user-attachments/assets/bd9a4345-cba4-4ba0-b65c-4ef9d395670e" />
+
+***
+
+
+***
+<img width="1708" height="672" alt="image" src="https://github.com/user-attachments/assets/58b7c79f-e454-483f-bd7d-1730f8491cb7" />
+
+***
 
 
 
