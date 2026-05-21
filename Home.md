@@ -1,1 +1,2 @@
-Welcome to the SYS-265 wiki!
+# Welcome to Sophia's SYS-265 GitHub Wiki!
+
